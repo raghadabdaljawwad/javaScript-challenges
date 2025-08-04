@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Async Await Example 7</title>
+</head>
+<body>
+  <h2>Example 7: Async Function with Error Handling</h2>
+  <script>
+    async function fetchData() {
+      try {
+        const response = await fetch("https://invalid-api.com/data");
+        const data = await response.json();
+        console.log(data);
+      } catch (error) {
+        console.log("Fetch failed");
+      }
+    }
+
+    fetchData();
+  </script>
+</body>
+</html>

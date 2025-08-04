@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>OOP Example 18</title>
+</head>
+<body>
+  <h2>Example 18: Inheritance in OOP</h2>
+  <script>
+    class Animal {
+      speak() {
+        console.log("Animal speaks");
+      }
+    }
+
+    class Dog extends Animal {
+      speak() {
+        console.log("Dog barks");
+      }
+    }
+
+    const dog = new Dog();
+    dog.speak(); 
+  </script>
+</body>
+</html>

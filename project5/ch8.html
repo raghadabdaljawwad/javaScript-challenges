@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Async Await Example 8</title>
+</head>
+<body>
+  <h2>Example 8: Convert Callback to Async/Await</h2>
+  <script>
+    function delay(ms) {
+      return new Promise(resolve => setTimeout(resolve, ms));
+    }
+
+    async function runTask() {
+      await delay(2000);
+      console.log("Done after 2 seconds");
+    }
+
+    runTask();
+  </script>
+</body>
+</html>

@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Callback Example 11</title>
+</head>
+<body>
+  <h2>Example 11: Simple Callback</h2>
+  <script>
+    function readDataFromDB(callback) {
+      setTimeout(() => {
+        const data = "User data from DB";
+        callback(data);
+      }, 1000);
+    }
+
+    readDataFromDB(result => {
+      console.log(result);
+    });
+  </script>
+</body>
+</html>

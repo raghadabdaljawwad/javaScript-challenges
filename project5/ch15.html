@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Callback Example 15</title>
+</head>
+<body>
+  <h2>Example 15: Multiple Callbacks</h2>
+  <script>
+    function executeCallbacks(callbacks) {
+      for (let i = 0; i < callbacks.length; i++) {
+        callbacks[i](() => {
+          console.log(`Callback ${i + 1} executed`);
+        });
+      }
+    }
+
+    const cb1 = (done) => setTimeout(done, 1000);
+    const cb2 = (done) => setTimeout(done, 2000);
+    const cb3 = (done) => setTimeout(done, 1500);
+
+    executeCallbacks([cb1, cb2, cb3]);
+  </script>
+</body>
+</html>

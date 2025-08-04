@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Promise Example 2</title>
+</head>
+<body>
+  <h2>Example 2: Handle Promise Rejection</h2>
+  <script>
+    const errorPromise = new Promise((resolve, reject) => {
+      setTimeout(() => {
+        reject("Something went wrong");
+      }, 1000);
+    });
+
+    errorPromise.catch(error => console.log(error));
+  </script>
+</body>
+</html>
